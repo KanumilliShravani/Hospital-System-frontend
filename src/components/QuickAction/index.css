@@ -1,0 +1,10 @@
+.action-btn {
+  padding: 8px 16px;
+  border: none;
+  margin: 20px;
+  font-size: 18px;
+  border-radius: 8px;
+  background: #022566;
+  color: white;
+  cursor: pointer;
+}

@@ -1,0 +1,32 @@
+.patient-list-container{
+ height: 100vh;
+ padding: 20px;
+ display: flex;
+ flex-direction: column;
+}
+.add-doctor-card{
+    display: flex;
+    top: 20px;
+    position: relative;
+    justify-content: space-between;
+    align-items: center;
+}
+.add-doctor-btn{
+    background-color: #022566;
+    color: #fff;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 20px;
+    margin: 20px;
+    border: 1px solid #022566;
+}
+.add-doctor-btn:hover{
+  background-color: #3d5e9a;
+}
+
+.heading{
+ color: #000;
+    font-size: 36px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+}

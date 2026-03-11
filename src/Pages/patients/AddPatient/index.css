@@ -1,0 +1,43 @@
+.add-patient-container{
+     display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+    min-height: 100vh;
+}
+.heading{
+ color: #022566;
+    font-size: 36px;
+    font-family: "Roboto";
+    font-weight: 600;
+}
+.input-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: 20px;
+    font-size: 20px;
+}
+.input-box{
+    width: 350px;
+    height: 40px;
+    border-radius: 5px;
+    font-size: 20px;
+}
+.Submit-btn{
+    background-color: #022566;
+    color: #fff;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 20px;
+    margin: 20px;
+    border: 1px solid #022566;
+}
+.Submit-btn:hover{
+  background-color: #1f3a6d;
+}
+.msg{
+    color: #0e729c;
+    font-size: 20px;
+}
